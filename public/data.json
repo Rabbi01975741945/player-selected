@@ -1,0 +1,82 @@
+[
+  {
+    "id": 1,
+    "category": "Batsman",
+    "name": "Virat Kohli",
+    "player_image": "https://i.ibb.co.com/v6ZwbSrr/2.jpg",
+    "age": 36,
+    "price": 1800000
+  },
+  {
+    "id": 2,
+    "category": "Batsman",
+    "name": "Steve Smith",
+    "player_image": "https://i.ibb.co.com/svdQ8gR4/MV5-BYTlh-Yjkz-NTQt-Mj-Fi-NS00-NDYy-LThl-NTgt-MWE4-ZTI0-ZTY4-Nm-M1-Xk-Ey-Xk-Fqc-Gc-V1.jpg",
+    "age": 36,
+    "price": 1600000
+  },
+  {
+    "id": 3,
+    "category": "Fast Baller",
+    "name": "Jasprit Bumrah",
+    "player_image": "https://i.ibb.co.com/6JFtcgnT/AFP-20241122-36-N39-GM-v1-High-Res-Cricket-Aus-Ind-1733131187.webp",
+    "age": 44,
+    "price": 1500000
+  },
+  {
+    "id": 4,
+    "category": "All-Rounder",
+    "name": "Sakib-Al-Hasan",
+    "player_image": "https://i.ibb.co.com/TDnMpyVq/Al-Hasan.jpg",
+    "age": 50,
+    "price": 12000000
+  },
+  {
+    "id": 5,
+    "category": "All-Rounder",
+    "name": "Rashid Khan",
+    "player_image": "https://i.ibb.co.com/BVPKGzNX/Rashid-Khan.jpg",
+    "age": 34,
+    "price": 1400000
+  },
+  {
+    "id": 6,
+    "category": "Batsman",
+    "name": "Kane Williamson",
+    "player_image": "https://i.ibb.co.com/v6y41C9V/images-16.jpg",
+    "age": 50,
+    "price": 2000000
+  },
+  {
+    "id": 7,
+    "category": "Batsman",
+    "name": "Russel",
+    "player_image": "https://i.ibb.co.com/N6F15hHN/4913.webp",
+    "age": 47,
+    "price": 1300000
+  },
+  {
+    "id": 8,
+    "category": "All-Rounder",
+    "name": "Ben Strock",
+    "player_image": "https://i.ibb.co.com/kg8Sxd00/images-15.jpg",
+    "age": 49,
+    "price": 1700000
+  },
+  {
+    "id": 9,
+    "category": "Batsman",
+    "name": "Babar Azam",
+    "player_image": "https://i.ibb.co.com/1j1MvmJ/images.jpg",
+    "age": 40,
+    "price": 1100000
+  },
+  {
+    "id": 10,
+    "category": "Batsman",
+    "name": "ABD Viliers",
+    "player_image": "https://i.ibb.co.com/k2by4sMk/214.jpg",
+    "age": 35,
+    "price": 1500000
+  }
+]
